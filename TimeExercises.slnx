@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Backend/Backend.csproj" Id="383a80fd-2236-4687-97fc-4d230b998bc5" />
+  <Project Path="Frontend/Frontend.csproj" Id="ff0b542c-9ea6-43ce-9e3e-16a462b0d010" />
+</Solution>
